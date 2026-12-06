@@ -2,6 +2,13 @@
 
 Developer tools, projects, and updates from Better Tomorrow.
 
+Follow for more: [Threads](https://www.threads.com/@bettertomorrow.dev) · [Instagram](https://www.instagram.com/bettertomorrow.dev) · [YouTube](https://www.youtube.com/@BetterTomorrowDev) · [TikTok](https://www.tiktok.com/@bettertomorrow.dev)
+
+---
+
+[📺 eInk timetable fridge magnet](https://github.com/bettertomorrow-dev/nwsppr)
+
+
 ## Projects
 
 | Project | What it does |
@@ -12,10 +19,3 @@ Developer tools, projects, and updates from Better Tomorrow.
 | [Homebrew tap](https://github.com/bettertomorrow-dev/homebrew-tap) | Install Better Tomorrow tools with Homebrew. |
 
 [Browse all repositories](https://github.com/orgs/bettertomorrow-dev/repositories)
-
-## Follow along
-
-[YouTube](https://www.youtube.com/@BetterTomorrowDev) ·
-[Instagram](https://www.instagram.com/bettertomorrow.dev) ·
-[TikTok](https://www.tiktok.com/@bettertomorrow.dev) ·
-[Threads](https://www.threads.com/@bettertomorrow.dev)
